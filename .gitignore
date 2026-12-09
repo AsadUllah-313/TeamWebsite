@@ -1,0 +1,19 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build folders
+[Bb]in/
+[Oo]bj/
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
